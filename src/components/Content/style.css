@@ -1,0 +1,41 @@
+.content-area {
+    font-family: Verdana;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    height: 100%;
+    flex-wrap: wrap;
+    gap: 0;
+    background-color: rgba(0, 0, 0, .4);
+      text-align: center;
+}
+
+.content-title-container {
+    width: 100%;
+}
+
+.content-title {
+    width: 50%;
+    margin: 0 auto;
+    color: white;
+    font-size: 25px;
+}
+
+@media screen and (min-width: 1024px) {
+    .content-title {
+        font-size: 50px;
+    }
+}
+
+.content-desc-container {
+    width: 100%;
+}
+
+.content-desc {
+     color: white;
+    width: 60%;
+    margin: 25px auto 0;
+    line-height: 30px;
+    font-size: 14px;
+}
