@@ -1,9 +1,10 @@
 <script setup lang="tsx">
 
-  import HeroSlider, { type HeroSlides } from './components/HeroSlider';
   import { reactive } from 'vue';
+  import { type HeroSlides } from "i-hero-slider";
   import Content from './components/Content';
   import "./style.css";
+  
 
   const slides = reactive<HeroSlides>([
     {
@@ -39,7 +40,7 @@
 
   <div class="doc-container">
 
-    <h3>Documentation of Hero Slider 1.0.0:</h3>
+    <h3>Documentation of I Hero Slider 1.0.0:</h3>
 
     <ul>
       <li><strong>slides: array of objects { src: string, content: component or string }</strong>: src for image source, content for content in slides</li>

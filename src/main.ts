@@ -1,4 +1,5 @@
 import { createApp } from 'vue'
 import App from './App.vue'
-
-createApp(App).mount('#app')
+import HeroSlider from "i-hero-slider";
+import "i-hero-slider/dist/style.css";
+createApp(App).use(HeroSlider).mount('#app')
